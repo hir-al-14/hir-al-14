@@ -208,7 +208,7 @@ GitHub activity statistics and monthly contribution graph.
 <!-- GRAPH AREA -->
 
 <polygon
-  points="365,178 365.0,178.0 400.5,172.5 435.9,157.5 471.4,159.0 506.8,152.9 542.3,150.6 577.7,149.5 613.2,161.6 648.6,178.0 684.1,88.0 719.5,156.1 755.0,146.5 755,178"
+  points="365,178 365.0,172.5 400.5,157.5 435.9,159.0 471.4,152.9 506.8,150.6 542.3,149.5 577.7,161.6 613.2,178.0 648.6,88.0 684.1,156.1 719.5,146.5 755.0,178.0 755,178"
   class="area"
 />
 
@@ -216,7 +216,7 @@ GitHub activity statistics and monthly contribution graph.
 <!-- GRAPH LINE -->
 
 <polyline
-  points="365.0,178.0 400.5,172.5 435.9,157.5 471.4,159.0 506.8,152.9 542.3,150.6 577.7,149.5 613.2,161.6 648.6,178.0 684.1,88.0 719.5,156.1 755.0,146.5"
+  points="365.0,172.5 400.5,157.5 435.9,159.0 471.4,152.9 506.8,150.6 542.3,149.5 577.7,161.6 613.2,178.0 648.6,88.0 684.1,156.1 719.5,146.5 755.0,178.0"
   class="graph"
 />
 
@@ -226,84 +226,84 @@ GitHub activity statistics and monthly contribution graph.
 
     <circle
       cx="365.0"
-      cy="178.0"
-      r="3.5"
-      class="dot"
-    />
-    
-    <circle
-      cx="400.5"
       cy="172.5"
       r="3.5"
       class="dot"
     />
     
     <circle
-      cx="435.9"
+      cx="400.5"
       cy="157.5"
       r="3.5"
       class="dot"
     />
     
     <circle
-      cx="471.4"
+      cx="435.9"
       cy="159.0"
       r="3.5"
       class="dot"
     />
     
     <circle
-      cx="506.8"
+      cx="471.4"
       cy="152.9"
       r="3.5"
       class="dot"
     />
     
     <circle
-      cx="542.3"
+      cx="506.8"
       cy="150.6"
       r="3.5"
       class="dot"
     />
     
     <circle
-      cx="577.7"
+      cx="542.3"
       cy="149.5"
       r="3.5"
       class="dot"
     />
     
     <circle
-      cx="613.2"
+      cx="577.7"
       cy="161.6"
       r="3.5"
       class="dot"
     />
     
     <circle
-      cx="648.6"
+      cx="613.2"
       cy="178.0"
       r="3.5"
       class="dot"
     />
     
     <circle
-      cx="684.1"
+      cx="648.6"
       cy="88.0"
       r="3.5"
       class="dot"
     />
     
     <circle
-      cx="719.5"
+      cx="684.1"
       cy="156.1"
       r="3.5"
       class="dot"
     />
     
     <circle
-      cx="755.0"
+      cx="719.5"
       cy="146.5"
+      r="3.5"
+      class="dot"
+    />
+    
+    <circle
+      cx="755.0"
+      cy="178.0"
       r="3.5"
       class="dot"
     />
@@ -319,7 +319,7 @@ GitHub activity statistics and monthly contribution graph.
           text-anchor="middle"
           class="month"
         >
-          Dec
+          Jan
         </text>
         
         <text
@@ -328,7 +328,7 @@ GitHub activity statistics and monthly contribution graph.
           text-anchor="middle"
           class="month"
         >
-          Feb
+          Mar
         </text>
         
         <text
@@ -337,7 +337,7 @@ GitHub activity statistics and monthly contribution graph.
           text-anchor="middle"
           class="month"
         >
-          Apr
+          May
         </text>
         
         <text
@@ -346,7 +346,7 @@ GitHub activity statistics and monthly contribution graph.
           text-anchor="middle"
           class="month"
         >
-          Jun
+          Jul
         </text>
         
         <text
@@ -355,7 +355,7 @@ GitHub activity statistics and monthly contribution graph.
           text-anchor="middle"
           class="month"
         >
-          Aug
+          Sep
         </text>
         
         <text
@@ -364,7 +364,7 @@ GitHub activity statistics and monthly contribution graph.
           text-anchor="middle"
           class="month"
         >
-          Oct
+          Nov
         </text>
         
         <text
@@ -373,7 +373,7 @@ GitHub activity statistics and monthly contribution graph.
           text-anchor="middle"
           class="month"
         >
-          Nov
+          Dec
         </text>
         
 
